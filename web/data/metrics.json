@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-05T03:50:03.202657+00:00",
-  "lastRunAt": "2026-12-05T03:24:12.4041298+00:00",
+  "generatedAt": "2026-12-05T12:53:55.2653188+00:00",
+  "lastRunAt": "2026-12-05T12:28:07.9266076+00:00",
   "mode": "Parallel",
-  "durationMs": 1550799.1825,
+  "durationMs": 1547339.2284,
   "unmatchedGames": 4,
-  "uncertainMatches": 149,
+  "uncertainMatches": 150,
   "stageDurations": [
     {
       "name": "Descubrimiento",
-      "durationMs": 1246605.2626
+      "durationMs": 1246466.1976
     },
     {
       "name": "Descarga",
-      "durationMs": 1314236.6036
+      "durationMs": 1314262.1256
     },
     {
       "name": "An\u00E1lisis",
-      "durationMs": 1314226.3358
+      "durationMs": 1314254.7756
     },
     {
       "name": "Emparejamiento",
-      "durationMs": 1314232.6686
+      "durationMs": 1314256.3193
     },
     {
       "name": "Persistencia",
-      "durationMs": 1314233.5101
+      "durationMs": 1314256.4687
     },
     {
       "name": "Publicaci\u00F3n",
-      "durationMs": 1316144.4989
+      "durationMs": 1316152.3873
     }
   ],
   "requestsBySite": [
