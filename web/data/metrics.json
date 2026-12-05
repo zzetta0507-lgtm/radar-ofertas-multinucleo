@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-05T12:53:55.2653188+00:00",
-  "lastRunAt": "2026-12-05T12:28:07.9266076+00:00",
+  "generatedAt": "2026-12-05T21:15:54.6044569+00:00",
+  "lastRunAt": "2026-12-05T20:49:59.8311482+00:00",
   "mode": "Parallel",
-  "durationMs": 1547339.2284,
+  "durationMs": 1554773.6765,
   "unmatchedGames": 4,
-  "uncertainMatches": 150,
+  "uncertainMatches": 149,
   "stageDurations": [
     {
       "name": "Descubrimiento",
-      "durationMs": 1246466.1976
+      "durationMs": 1247712.2693
     },
     {
       "name": "Descarga",
-      "durationMs": 1314262.1256
+      "durationMs": 1315376.9469
     },
     {
       "name": "An\u00E1lisis",
-      "durationMs": 1314254.7756
+      "durationMs": 1315367.3568
     },
     {
       "name": "Emparejamiento",
-      "durationMs": 1314256.3193
+      "durationMs": 1315377.9117
     },
     {
       "name": "Persistencia",
-      "durationMs": 1314256.4687
+      "durationMs": 1315379.4483
     },
     {
       "name": "Publicaci\u00F3n",
-      "durationMs": 1316152.3873
+      "durationMs": 1317225.062
     }
   ],
   "requestsBySite": [
@@ -41,73 +41,73 @@
     },
     {
       "site": "Eneba",
-      "successful": 222,
+      "successful": 220,
       "retried": 0,
-      "failed": 1705,
-      "total": 1927
+      "failed": 1709,
+      "total": 1929
     },
     {
       "site": "Epic Games Store",
       "successful": 0,
       "retried": 0,
-      "failed": 1927,
-      "total": 1927
+      "failed": 1929,
+      "total": 1929
     },
     {
       "site": "Fanatical",
       "successful": 0,
       "retried": 0,
-      "failed": 963,
-      "total": 963
+      "failed": 964,
+      "total": 964
     },
     {
       "site": "GameBillet",
       "successful": 0,
       "retried": 0,
-      "failed": 963,
-      "total": 963
+      "failed": 964,
+      "total": 964
     },
     {
       "site": "GamersGate",
-      "successful": 964,
+      "successful": 965,
       "retried": 0,
-      "failed": 963,
-      "total": 1927
+      "failed": 964,
+      "total": 1929
     },
     {
       "site": "Gamesplanet",
       "successful": 0,
       "retried": 0,
-      "failed": 963,
-      "total": 963
+      "failed": 964,
+      "total": 964
     },
     {
       "site": "GOG",
-      "successful": 956,
+      "successful": 957,
       "retried": 0,
-      "failed": 971,
-      "total": 1927
+      "failed": 972,
+      "total": 1929
     },
     {
       "site": "Green Man Gaming",
       "successful": 0,
       "retried": 0,
-      "failed": 963,
-      "total": 963
+      "failed": 964,
+      "total": 964
     },
     {
       "site": "Humble Store",
       "successful": 0,
       "retried": 0,
-      "failed": 963,
-      "total": 963
+      "failed": 964,
+      "total": 964
     },
     {
       "site": "IndieGala",
       "successful": 0,
       "retried": 0,
-      "failed": 963,
-      "total": 963
+      "failed": 964,
+      "total": 964
     },
     {
       "site": "OpenCritic",
@@ -118,17 +118,17 @@
     },
     {
       "site": "Steam",
-      "successful": 1215,
+      "successful": 1216,
       "retried": 0,
-      "failed": 1060,
-      "total": 2275
+      "failed": 1061,
+      "total": 2277
     },
     {
       "site": "WinGameStore",
       "successful": 0,
       "retried": 0,
-      "failed": 963,
-      "total": 963
+      "failed": 964,
+      "total": 964
     }
   ]
 }
