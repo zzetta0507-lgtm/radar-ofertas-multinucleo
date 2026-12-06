@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-06T02:33:14.3670538+00:00",
-  "lastRunAt": "2026-12-06T02:08:04.4619324+00:00",
+  "generatedAt": "2026-12-06T10:52:30.6486689+00:00",
+  "lastRunAt": "2026-12-06T10:24:45.8033424+00:00",
   "mode": "Parallel",
-  "durationMs": 1509905.4585,
+  "durationMs": 1664846.1476,
   "unmatchedGames": 4,
-  "uncertainMatches": 139,
+  "uncertainMatches": 136,
   "stageDurations": [
     {
       "name": "Descubrimiento",
-      "durationMs": 1289738.5372
+      "durationMs": 1289665.6205
     },
     {
       "name": "Descarga",
-      "durationMs": 1356460.18
+      "durationMs": 1357314.5409
     },
     {
       "name": "An\u00E1lisis",
-      "durationMs": 1356455.3525
+      "durationMs": 1357304.56
     },
     {
       "name": "Emparejamiento",
-      "durationMs": 1356457.6046
+      "durationMs": 1357309.2284
     },
     {
       "name": "Persistencia",
-      "durationMs": 1356457.7801
+      "durationMs": 1357310.6421
     },
     {
       "name": "Publicaci\u00F3n",
-      "durationMs": 1357838.0421
+      "durationMs": 1359609.381
     }
   ],
   "requestsBySite": [
@@ -41,9 +41,9 @@
     },
     {
       "site": "Eneba",
-      "successful": 228,
+      "successful": 231,
       "retried": 0,
-      "failed": 1701,
+      "failed": 1698,
       "total": 1929
     },
     {
@@ -118,9 +118,9 @@
     },
     {
       "site": "Steam",
-      "successful": 1258,
+      "successful": 1259,
       "retried": 0,
-      "failed": 1061,
+      "failed": 1060,
       "total": 2319
     },
     {
