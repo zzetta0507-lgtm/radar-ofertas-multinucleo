@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-17T01:18:26.3736882+00:00",
-  "lastRunAt": "2026-12-17T00:50:54.078418+00:00",
+  "generatedAt": "2026-12-17T07:23:46.5167302+00:00",
+  "lastRunAt": "2026-12-17T06:55:53.2797404+00:00",
   "mode": "Parallel",
-  "durationMs": 1652295.8695,
+  "durationMs": 1673237.6956,
   "unmatchedGames": 4,
-  "uncertainMatches": 140,
+  "uncertainMatches": 142,
   "stageDurations": [
     {
       "name": "Descubrimiento",
-      "durationMs": 1292663.109
+      "durationMs": 1292530.4558
     },
     {
       "name": "Descarga",
-      "durationMs": 1360347.7426
+      "durationMs": 1360251.2354
     },
     {
       "name": "An\u00E1lisis",
-      "durationMs": 1360341.8317
+      "durationMs": 1360241.5362
     },
     {
       "name": "Emparejamiento",
-      "durationMs": 1360347.6352
+      "durationMs": 1360250.1288
     },
     {
       "name": "Persistencia",
-      "durationMs": 1360347.7546
+      "durationMs": 1360249.9083
     },
     {
       "name": "Publicaci\u00F3n",
-      "durationMs": 1362818.6047
+      "durationMs": 1362871.8134
     }
   ],
   "requestsBySite": [
@@ -41,9 +41,9 @@
     },
     {
       "site": "Eneba",
-      "successful": 234,
+      "successful": 226,
       "retried": 0,
-      "failed": 1707,
+      "failed": 1715,
       "total": 1941
     },
     {
