@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-20T11:19:08.0790722+00:00",
-  "lastRunAt": "2026-12-20T10:51:26.4540295+00:00",
+  "generatedAt": "2026-12-20T16:23:46.9602269+00:00",
+  "lastRunAt": "2026-12-20T15:58:29.9774066+00:00",
   "mode": "Parallel",
-  "durationMs": 1661625.7682,
+  "durationMs": 1516983.1424,
   "unmatchedGames": 3,
-  "uncertainMatches": 159,
+  "uncertainMatches": 160,
   "stageDurations": [
     {
       "name": "Descubrimiento",
-      "durationMs": 1234565.4131
+      "durationMs": 1235748.4874
     },
     {
       "name": "Descarga",
-      "durationMs": 1302236.5194
+      "durationMs": 1303420.9305
     },
     {
       "name": "An\u00E1lisis",
-      "durationMs": 1302230.4567
+      "durationMs": 1303416.5526
     },
     {
       "name": "Emparejamiento",
-      "durationMs": 1302236.5315
+      "durationMs": 1303422.4374
     },
     {
       "name": "Persistencia",
-      "durationMs": 1302236.5739
+      "durationMs": 1303422.8971
     },
     {
       "name": "Publicaci\u00F3n",
-      "durationMs": 1305124.6474
+      "durationMs": 1305619.2388
     }
   ],
   "requestsBySite": [
@@ -41,9 +41,9 @@
     },
     {
       "site": "Eneba",
-      "successful": 222,
+      "successful": 223,
       "retried": 0,
-      "failed": 1699,
+      "failed": 1698,
       "total": 1921
     },
     {
@@ -118,10 +118,10 @@
     },
     {
       "site": "Steam",
-      "successful": 1203,
+      "successful": 1205,
       "retried": 0,
-      "failed": 1058,
-      "total": 2261
+      "failed": 1057,
+      "total": 2262
     },
     {
       "site": "WinGameStore",
